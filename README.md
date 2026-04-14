@@ -2,6 +2,11 @@
 
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/output/pacman-contribution-graph.svg">
+</picture>
 ### 🚀 Recents Projects
 <p align="center">
     <a href="https://github.com/joaopeccanha18/FivemModForDiscord">
