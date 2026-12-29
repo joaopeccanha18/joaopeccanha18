@@ -1,127 +1,60 @@
 <div align="center">
 
-<img src="./cracha-joao.svg" width="220" alt="Crachá de João Peçanha, FDE Pleno, iOS e Android Developer na Over Horizon" />
+<picture><source media="(max-width: 600px)" srcset="./imagens/capa-celular.svg" /><img src="./imagens/capa.svg" width="832" alt="João Peçanha, Forward Deployed Engineer Pleno, iOS e Android Developer. Sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção." /></picture>
 
-# João Peçanha
+<a href="https://www.linkedin.com/in/joaopeccanha/"><img src="./imagens/botao-linkedin.webp" width="264" alt="LinkedIn" /></a><a href="https://www.instagram.com/joaopeccanha/"><img src="./imagens/botao-instagram.webp" width="264" alt="Instagram" /></a><a href="https://overhorizon.com.br"><img src="./imagens/botao-overhorizon.webp" width="264" alt="Over Horizon" /></a>
 
-**Forward Deployed Engineer (FDE) Pleno · iOS & Android Developer**
-
-Crio sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção.
-
-📍 Aveiro, Portugal · 🏢 [Over Horizon](https://overhorizon.com.br) · 🎓 Escola Profissional de Aveiro
-
-[**LinkedIn**](https://www.linkedin.com/in/joaopeccanha/) · [**Instagram**](https://www.instagram.com/joaopeccanha/)
+<h4>Aveiro, Portugal · Escola Profissional de Aveiro</h4>
 
 </div>
 
-## 🌅 Trabalhos na Over Horizon
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-over-horizon-escuro.svg" /><img src="./imagens/titulo-over-horizon-claro.svg" alt="Trabalhos na Over Horizon" /></picture></h3>
 
-Sites e aplicativos feitos na [Over Horizon](https://overhorizon.com.br).
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://imigrar.org"><img src="./projetos/imigrar.webp" alt="Portal Imigrar.org no computador e no celular" width="100%" /></a>
-<h3><a href="https://imigrar.org">Imigrar.org</a></h3>
-<p>Portal de notícias, vagas de emprego e guias sobre a vida em Portugal, com um app próprio para o jornal.</p>
-<p><code>WordPress</code> <code>React Native</code> <code>Expo</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://app.lusoplus.imigrar.org"><img src="./projetos/luso.webp" alt="Quiz Luso+ no computador e no celular" width="100%" /></a>
-<h3><a href="https://app.lusoplus.imigrar.org">Luso+</a></h3>
-<p>Quiz diário sobre história, língua e cultura de Portugal, com sequência, 20 níveis e 13 medalhas.</p>
-<p><code>TypeScript</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://autentique.pt"><img src="./projetos/autentique.webp" alt="Site da Autentique no computador e no celular" width="100%" /></a>
-<h3><a href="https://autentique.pt">Autentique</a></h3>
-<p>Site de autenticação de documentos, com preços abertos e pedido de triagem.</p>
-<p><code>TypeScript</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://raizonline.com"><img src="./projetos/raizes.webp" alt="Site da Raízes no computador e no celular" width="100%" /></a>
-<h3><a href="https://raizonline.com">Raízes</a></h3>
-<p>Site de uma mentoria e comunidade para mulheres.</p>
-<p><code>Astro</code></p>
-</td>
-</tr>
-</table>
+<a href="https://imigrar.org"><img src="./imagens/projeto-imigrar.webp" width="416" alt="Imigrar.org: Portal de notícias, vagas e guias sobre a vida em Portugal, com app próprio para o jornal. Feito com WordPress, React Native, Expo." /></a><a href="https://luso.imigrar.org"><img src="./imagens/projeto-luso.webp" width="416" alt="Luso+: Perguntas diárias para a prova da nacionalidade portuguesa, no site e no aplicativo. Feito com TypeScript." /></a><a href="https://autentique.pt"><img src="./imagens/projeto-autentique.webp" width="416" alt="Autentique: Site de autenticação de documentos, com preços abertos e pedido de triagem. Feito com TypeScript." /></a><a href="https://raizonline.com"><img src="./imagens/projeto-raizes.webp" width="416" alt="Raízes: Site de uma mentoria e comunidade para mulheres. Feito com Astro." /></a>
 
-## 🏋️ Trabalhos no Balance Fitness Club
+</div>
 
-Sistemas para as telas do ginásio, em Aveiro.
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-balance-escuro.svg" /><img src="./imagens/titulo-balance-claro.svg" alt="Trabalhos no Balance Fitness Club" /></picture></h3>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="./projetos/painel-digital.webp" alt="Ilustração de uma TV com o mapa de aulas" width="100%" />
-<h3>Painel Digital</h3>
-<p>TV do ginásio que alterna entre os mapas de aulas e as fotos do clube, com relógio e meteorologia. A equipe atualiza tudo pelo Google Drive.</p>
-<p><code>JavaScript</code> <code>Google Apps Script</code><br/><sub>Código privado</sub></p>
-</td>
-<td width="50%" valign="top">
-<img src="./projetos/painel-fotos.webp" alt="Ilustração de fotos enviadas do celular para um mural" width="100%" />
-<h3>Mural de Fotos</h3>
-<p>Os membros enviam a foto pelo celular e ela aparece no telão poucos segundos depois. As antigas saem sozinhas em 30 dias.</p>
-<p><code>JavaScript</code> <code>Google Apps Script</code><br/><sub>Código privado</sub></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-## 🎓 Projetos acadêmicos
+<img src="./imagens/projeto-painel-digital.webp" width="416" alt="Painel Digital: TV do ginásio com mapas de aulas, fotos, relógio e meteorologia, atualizada pelo Google Drive. Feito com JavaScript, Google Apps Script." /><img src="./imagens/projeto-mural-fotos.webp" width="416" alt="Mural de Fotos: O membro envia a foto pelo celular e ela aparece no telão poucos segundos depois. Feito com JavaScript, Google Apps Script." />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://aquagestbc.pt"><img src="./projetos/aquagest.webp" alt="AquaGest no computador e no celular" width="100%" /></a>
-<h3><a href="https://aquagestbc.pt">AquaGest</a></h3>
-<p>Projeto final de curso (PAP), já em produção. Gestão de escolas de natação, com chamada em tempo real na borda da piscina, turmas e alunos.</p>
-<p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code><br/><sub>Código privado</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/joaopeccanha18/PlantEyeAI"><img src="./projetos/planteye.webp" alt="Ilustração de uma folha analisada pela câmera" width="100%" /></a>
-<h3><a href="https://github.com/joaopeccanha18/PlantEyeAI">PlantEyeAI</a></h3>
-<p>Diagnóstico florestal por imagem: pragas do eucalipto, espécies invasoras e mapa das análises. Feito com Ricardo Cândido.</p>
-<p><code>React</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code><br/><sub>Código aberto</sub></p>
-</td>
-</tr>
-</table>
+</div>
 
-## 🛠️ Projetos próprios
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-academicos-escuro.svg" /><img src="./imagens/titulo-academicos-claro.svg" alt="Projetos acadêmicos" /></picture></h3>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="./projetos/parksmart.webp" alt="Telas do ParkSmart: gestão das vagas e painel exterior para os condutores" width="100%" />
-<h3>ParkSmart</h3>
-<p>Estacionamento monitorado vaga a vaga, com painel para os condutores e um simulador que faz o papel dos sensores.</p>
-<p><code>Node.js</code> <code>React</code> <code>WebSocket</code> <code>SQLite</code><br/><sub>Código privado</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/joaopeccanha18/FivemModForDiscord"><img src="./projetos/fivem.webp" alt="Ilustração de uma cidade ligada a um canal do Discord" width="100%" /></a>
-<h3><a href="https://github.com/joaopeccanha18/FivemModForDiscord">FiveM + Discord</a></h3>
-<p>Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs, tudo configurado por comandos.</p>
-<p><code>Node.js</code> <code>discord.js</code> <code>MySQL</code> <code>Lua</code><br/><sub>Código aberto</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="./projetos/vozap.webp" alt="Ilustração de um áudio virando texto" width="100%" />
-<h3>VoZap</h3>
-<p>Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA.</p>
-<p><code>JavaScript</code> <code>Whisper</code> <code>Groq</code><br/><sub>Código privado</sub></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-## Tecnologias
+<a href="https://aquagestbc.pt"><img src="./imagens/projeto-aquagest.webp" width="416" alt="AquaGest: Projeto final de curso (PAP), em produção: gestão de escolas de natação, com chamada na borda da piscina. Feito com React, TypeScript, Supabase." /></a><img src="./imagens/projeto-planteye.webp" width="416" alt="PlantEyeAI: Diagnóstico florestal por imagem: pragas do eucalipto e invasoras. Feito com Ricardo Cândido. Feito com React, TypeScript, Gemini." />
 
-| Área | O que uso |
-|---|---|
-| **Mobile** | React Native e Expo nos projetos; também Swift e Kotlin |
-| **Interfaces** | TypeScript, JavaScript, React, Astro, Tailwind CSS, HTML, CSS, Figma |
-| **Back-end e dados** | Node.js, Python, PHP, PostgreSQL, Supabase, MySQL, SQLite |
-| **IA e automação** | Gemini, Whisper, Google Apps Script, bots para Discord |
-| **Infraestrutura** | Docker, Nginx, Linux, Vercel, Netlify, Git |
+</div>
+
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-pessoais-escuro.svg" /><img src="./imagens/titulo-pessoais-claro.svg" alt="Projetos pessoais" /></picture></h3>
+
+<details open>
+<summary><img src="./imagens/pasta-advrayner.webp" width="416" align="middle" alt="Pasta: sites advrayner, escritório do Dr. Rayner Francis" /></summary>
+
+<div align="center">
+
+<a href="https://advrayner.com"><img src="./imagens/projeto-advrayner-com.webp" width="416" alt="advrayner.com: Site principal do escritório: áreas de atuação, vistos, nacionalidade e cursos." /></a><a href="https://advrayner.pt"><img src="./imagens/projeto-advrayner-pt.webp" width="416" alt="advrayner.pt: Advocacia de imigração em Portugal e Espanha: vistos, nacionalidade e ações contra a AIMA." /></a>
+
+</div>
+
+</details>
+
+<div align="center">
+
+<img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." />
+
+</div>
+
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-tecnologias-escuro.svg" /><img src="./imagens/titulo-tecnologias-claro.svg" alt="Tecnologias" /></picture></h3>
+
+<div align="center">
+
+<img src="./imagens/tec-mobile.webp" width="416" alt="Mobile: React Native e Expo nos projetos; também Swift e Kotlin" /><img src="./imagens/tec-interfaces.webp" width="416" alt="Interfaces: TypeScript, JavaScript, React, Astro, Tailwind CSS, Figma" /><img src="./imagens/tec-backend.webp" width="416" alt="Back-end: Node.js, Python e PHP" /><img src="./imagens/tec-dados.webp" width="416" alt="Dados: PostgreSQL, Supabase, MySQL e SQLite" /><img src="./imagens/tec-ia.webp" width="416" alt="IA e automação: Gemini, Whisper, Google Apps Script e bots para Discord" /><img src="./imagens/tec-infra.webp" width="416" alt="Infraestrutura: Docker, Nginx, Linux, Vercel, Netlify e Git" />
+
+</div>
