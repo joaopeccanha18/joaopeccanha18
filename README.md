@@ -16,6 +16,12 @@
 
 </div>
 
+<div align="center">
+
+Mais telas do Luso+ em [**luso-demo**](https://github.com/joaopeccanha18/luso-demo)
+
+</div>
+
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-balance-escuro.svg" /><img src="./imagens/titulo-balance-claro.svg" alt="Trabalhos no Balance Fitness Club" /></picture></h3>
 
 <div align="center">
