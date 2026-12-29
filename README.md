@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<a href="https://aquagestbc.pt"><img src="./imagens/projeto-aquagest.webp" width="416" alt="AquaGest: Projeto final de curso (PAP), em produção: gestão de escolas de natação, com chamada na borda da piscina. Feito com React, TypeScript, Supabase." /></a><img src="./imagens/projeto-planteye.webp" width="416" alt="PlantEyeAI: Diagnóstico florestal por imagem: pragas do eucalipto e invasoras. Feito com Ricardo Cândido. Feito com React, TypeScript, Gemini." />
+<a href="https://aquagestbc.pt"><img src="./imagens/projeto-aquagest.webp" width="416" alt="AquaGest: Projeto final de curso (PAP), em produção: gestão de escolas de natação, com chamada na borda da piscina. Feito com React, TypeScript, Supabase." /></a><a href="https://github.com/joaopeccanha18/planteyeai-demo"><img src="./imagens/projeto-planteye.webp" width="416" alt="PlantEyeAI: Diagnóstico florestal por imagem: pragas do eucalipto e invasoras. Feito com Ricardo Cândido. Feito com React, TypeScript, Gemini." /></a>
 
 </div>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<a href="https://github.com/joaopeccanha18/parksmart-demo"><img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /></a><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." />
+<a href="https://github.com/joaopeccanha18/parksmart-demo"><img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /></a><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /><a href="https://github.com/joaopeccanha18/vozap-demo"><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." /></a>
 
 </div>
 
