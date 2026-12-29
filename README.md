@@ -1,6 +1,8 @@
 <!-- Header -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=João%20Peçanha&fontSize=70&fontAlignY=35&animation=twinkling&fontPattern=Oswald" />
+    <br />
+  <img src="./cracha-joao.svg" width="260" alt="Crachá de João Peçanha, FDE Pleno, iOS e Android Developer na Over Horizon" />
   
   <h3>
     <a href="https://readme-typing-svg.herokuapp.com"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Full+Stack+Developer;Cloud+Architecture;Advanced+DevOps" alt="Typing SVG" /></a>
