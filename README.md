@@ -94,7 +94,7 @@ Sistemas para as telas do ginásio, em Aveiro.
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./projetos/parksmart.webp" alt="Painel de gestão do ParkSmart" width="100%" />
+<img src="./projetos/parksmart.webp" alt="Telas do ParkSmart: gestão das vagas e painel exterior para os condutores" width="100%" />
 <h3>ParkSmart</h3>
 <p>Estacionamento monitorado vaga a vaga, com painel para os condutores e um simulador que faz o papel dos sensores.</p>
 <p><code>Node.js</code> <code>React</code> <code>WebSocket</code> <code>SQLite</code><br/><sub>Código privado</sub></p>
