@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="./imagens/capa-celular.svg" /><img src="./imagens/capa.svg" width="832" alt="João Peçanha, Forward Deployed Engineer Pleno, iOS e Android Developer. Sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/capa-celular.svg" /><img src="./imagens/capa.svg" width="832" alt="João Peçanha, Forward Deployed Engineer Pleno, iOS e Android Developer. Sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção." /></picture>
 
 <a href="https://www.linkedin.com/in/joaopeccanha/"><img src="./imagens/botao-linkedin.webp" width="264" alt="LinkedIn" /></a><a href="https://www.instagram.com/joaopeccanha/"><img src="./imagens/botao-instagram.webp" width="264" alt="Instagram" /></a><a href="https://overhorizon.com.br"><img src="./imagens/botao-overhorizon.webp" width="264" alt="Over Horizon" /></a>
 
@@ -8,7 +8,7 @@
 
 </div>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-over-horizon-escuro.svg" /><img src="./imagens/titulo-over-horizon-claro.svg" alt="Trabalhos na Over Horizon" /></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-over-horizon-escuro.svg" /><img src="./imagens/titulo-over-horizon-claro.svg" alt="Trabalhos na Over Horizon" /></picture></h3>
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 </div>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-balance-escuro.svg" /><img src="./imagens/titulo-balance-claro.svg" alt="Trabalhos no Balance Fitness Club" /></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-balance-escuro.svg" /><img src="./imagens/titulo-balance-claro.svg" alt="Trabalhos no Balance Fitness Club" /></picture></h3>
 
 <div align="center">
 
@@ -24,7 +24,7 @@
 
 </div>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-academicos-escuro.svg" /><img src="./imagens/titulo-academicos-claro.svg" alt="Projetos acadêmicos" /></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-academicos-escuro.svg" /><img src="./imagens/titulo-academicos-claro.svg" alt="Projetos acadêmicos" /></picture></h3>
 
 <div align="center">
 
@@ -32,7 +32,7 @@
 
 </div>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-pessoais-escuro.svg" /><img src="./imagens/titulo-pessoais-claro.svg" alt="Projetos pessoais" /></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-pessoais-escuro.svg" /><img src="./imagens/titulo-pessoais-claro.svg" alt="Projetos pessoais" /></picture></h3>
 
 <details open>
 <summary><img src="./imagens/pasta-advrayner.webp" width="416" align="middle" alt="Pasta: sites advrayner, escritório do Dr. Rayner Francis" /></summary>
@@ -51,7 +51,7 @@
 
 </div>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./imagens/titulo-tecnologias-escuro.svg" /><img src="./imagens/titulo-tecnologias-claro.svg" alt="Tecnologias" /></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-tecnologias-escuro.svg" /><img src="./imagens/titulo-tecnologias-claro.svg" alt="Tecnologias" /></picture></h3>
 
 <div align="center">
 
