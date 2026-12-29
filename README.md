@@ -63,6 +63,16 @@ Mais telas do AquaGest em [**aquagest-demo**](https://github.com/joaopeccanha18/
 
 </div>
 
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-trajetoria-escuro.svg" /><img src="./imagens/titulo-trajetoria-claro.svg" alt="Minha trajetória" /></picture></h3>
+
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/trajetoria-celular.webp" /><img src="./imagens/trajetoria.webp" width="832" alt="2019: Criei meu primeiro app. A primeira vez que uma ideia minha virou aplicativo. 2021: Comecei a estudar programação sozinho. Por conta própria, três anos antes de começar a formação. 2024: Formação em Desenvolvimento de Sistemas. Teoria, estágios e projetos que foram para o uso real, como o AquaGest. Balance Company, Nov. de 2026 até hoje · Aveiro, Portugal, presencial: Suporte de TI e desenvolvedor FDE. Suporte técnico no dia a dia e desenvolvimento de soluções junto de quem vai usá-las. Balance Company, Abr. a jun. de 2026 · Aveiro, Portugal, híbrido: Desenvolvimento full stack. Automação de setores, um SaaS de controle interno, fluxos de trabalho com IA e manutenção do servidor local. Para os membros do ginásio, o Painel Digital, na TV, com mapas de aulas, e o Mural de Fotos, que leva a foto do celular ao telão. Worten Portugal, Set. a dez. de 2025 · Presencial: Especialista em TI. Limpeza e reparo de computadores, reparo de celulares, PCs e servidores, e envio de equipamentos para conserto. 2026: RF Advogados e Over Horizon. Sites, aplicativos, automações e agentes de IA, da conversa ao sistema em produção. RF Advogados, Out. de 2026 até hoje · Portugal, remoto: Especialista em automação e desenvolvedor full stack. Automação de fluxos de trabalho, agentes de IA e desenvolvimento de SaaS para o escritório, além dos quatro sites advrayner: .com, .com.br, .pt e .site. Over Horizon: Forward Deployed Engineer (FDE) Pleno, desenvolvedor iOS e Android. Da conversa com o cliente ao sistema em produção: o site da agência, o portal Imigrar.org e o app do jornal, o Luso+ (site e aplicativo para a prova da nacionalidade portuguesa), a Autentique e a Raízes." /></picture>
+
+A história completa está no [**portfólio**](https://joaopeccanhadev.github.io/story)
+
+</div>
+
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-tecnologias-escuro.svg" /><img src="./imagens/titulo-tecnologias-claro.svg" alt="Tecnologias" /></picture></h3>
 
 <div align="center">
