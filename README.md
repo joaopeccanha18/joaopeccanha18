@@ -32,6 +32,12 @@
 
 </div>
 
+<div align="center">
+
+Mais telas do AquaGest em [**aquagest-demo**](https://github.com/joaopeccanha18/aquagest-demo)
+
+</div>
+
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/titulo-pessoais-escuro.svg" /><img src="./imagens/titulo-pessoais-claro.svg" alt="Projetos pessoais" /></picture></h3>
 
 <details open>
@@ -47,7 +53,7 @@
 
 <div align="center">
 
-<img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." />
+<a href="https://github.com/joaopeccanha18/parksmart-demo"><img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /></a><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." />
 
 </div>
 
