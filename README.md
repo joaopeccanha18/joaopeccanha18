@@ -2,7 +2,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/joaopeccanha18/joaopeccanha18/main/imagens/capa-celular.svg" /><img src="./imagens/capa.svg" width="832" alt="João Peçanha, Forward Deployed Engineer Pleno, iOS e Android Developer. Sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção." /></picture>
 
-<a href="https://www.linkedin.com/in/joaopeccanha/"><img src="./imagens/botao-linkedin.webp" width="264" alt="LinkedIn" /></a><a href="https://www.instagram.com/joaopeccanha/"><img src="./imagens/botao-instagram.webp" width="264" alt="Instagram" /></a><a href="https://overhorizon.com.br"><img src="./imagens/botao-overhorizon.webp" width="264" alt="Over Horizon" /></a>
+<a href="https://joaopeccanhadev.github.io/"><img src="./imagens/botao-portfolio.webp" width="208" alt="Portfólio" /></a><a href="https://www.linkedin.com/in/joaopeccanha/"><img src="./imagens/botao-linkedin.webp" width="208" alt="LinkedIn" /></a><a href="https://www.instagram.com/joaopeccanha/"><img src="./imagens/botao-instagram.webp" width="208" alt="Instagram" /></a><a href="https://overhorizon.com.br"><img src="./imagens/botao-overhorizon.webp" width="208" alt="Over Horizon" /></a>
 
 <h4>Aveiro, Portugal · Escola Profissional de Aveiro</h4>
 
