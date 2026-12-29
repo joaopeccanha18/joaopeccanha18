@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<a href="https://overhorizon.com.br"><img src="./imagens/projeto-overhorizon.webp" width="416" alt="Over Horizon: Site da agência: serviços, projetos e equipe, com um horizonte realista na abertura. Feito com React, TypeScript." /></a><a href="https://imigrar.org"><img src="./imagens/projeto-imigrar.webp" width="416" alt="Imigrar.org: Portal de notícias, vagas e guias sobre a vida em Portugal, com app próprio para o jornal. Feito com WordPress, React Native, Expo." /></a><a href="https://luso.imigrar.org"><img src="./imagens/projeto-luso.webp" width="416" alt="Luso+: Perguntas diárias para a prova da nacionalidade portuguesa, no site e no aplicativo. Feito com React Native, Expo, Next.js." /></a><a href="https://autentique.pt"><img src="./imagens/projeto-autentique.webp" width="416" alt="Autentique: Site de autenticação de documentos, com preços abertos e pedido de triagem. Feito com TypeScript." /></a><a href="https://raizonline.com"><img src="./imagens/projeto-raizes.webp" width="416" alt="Raízes: Site de uma mentoria e comunidade para mulheres. Feito com Astro." /></a>
+<a href="https://overhorizon.com.br"><img src="./imagens/projeto-overhorizon.webp" width="416" alt="Over Horizon: Site da agência: serviços, projetos e equipe, com um horizonte realista na abertura. Feito com React, TypeScript." /></a><a href="https://github.com/OverHorizonPT/imigrar-org-demo"><img src="./imagens/projeto-imigrar.webp" width="416" alt="Imigrar.org: Portal de notícias, vagas e guias sobre a vida em Portugal, com app próprio para o jornal. Feito com WordPress, React Native, Expo." /></a><a href="https://github.com/joaopeccanha18/luso-demo"><img src="./imagens/projeto-luso.webp" width="416" alt="Luso+: Perguntas diárias para a prova da nacionalidade portuguesa, no site e no aplicativo. Feito com React Native, Expo, Next.js." /></a><a href="https://autentique.pt"><img src="./imagens/projeto-autentique.webp" width="416" alt="Autentique: Site de autenticação de documentos, com preços abertos e pedido de triagem. Feito com TypeScript." /></a><a href="https://raizonline.com"><img src="./imagens/projeto-raizes.webp" width="416" alt="Raízes: Site de uma mentoria e comunidade para mulheres. Feito com Astro." /></a>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<a href="https://aquagestbc.pt"><img src="./imagens/projeto-aquagest.webp" width="416" alt="AquaGest: Projeto final de curso (PAP), em produção: gestão de escolas de natação, com chamada na borda da piscina. Feito com React, TypeScript, Supabase." /></a><a href="https://github.com/joaopeccanha18/planteyeai-demo"><img src="./imagens/projeto-planteye.webp" width="416" alt="PlantEyeAI: Diagnóstico florestal por imagem: pragas do eucalipto e invasoras. Feito com Ricardo Cândido. Feito com React, TypeScript, Gemini." /></a>
+<a href="https://github.com/joaopeccanha18/aquagest-demo"><img src="./imagens/projeto-aquagest.webp" width="416" alt="AquaGest: Projeto final de curso (PAP), em produção: gestão de escolas de natação, com chamada na borda da piscina. Feito com React, TypeScript, Supabase." /></a><a href="https://github.com/joaopeccanha18/planteyeai-demo"><img src="./imagens/projeto-planteye.webp" width="416" alt="PlantEyeAI: Diagnóstico florestal por imagem: pragas do eucalipto e invasoras. Feito com Ricardo Cândido. Feito com React, TypeScript, Gemini." /></a>
 
 </div>
 
@@ -39,7 +39,7 @@
 
 <div align="center">
 
-<a href="https://advrayner.com"><img src="./imagens/projeto-advrayner-com.webp" width="416" alt="advrayner.com: Site principal do escritório: áreas de atuação, vistos, nacionalidade e cursos." /></a><a href="https://advrayner.com.br"><img src="./imagens/projeto-advrayner-com-br.webp" width="416" alt="advrayner.com.br: Guia do visto de procura de trabalho em Portugal, feito para brasileiros." /></a><a href="https://advrayner.pt"><img src="./imagens/projeto-advrayner-pt.webp" width="416" alt="advrayner.pt: Advocacia de imigração em Portugal e Espanha: vistos, nacionalidade e ações contra a AIMA." /></a><a href="https://advrayner.site"><img src="./imagens/projeto-advrayner-site.webp" width="416" alt="advrayner.site: Imigração para Portugal com apoio jurídico: vistos e nacionalidade." /></a>
+<a href="https://github.com/OverHorizonPT/advrayner-com-demo"><img src="./imagens/projeto-advrayner-com.webp" width="416" alt="advrayner.com: Site principal do escritório: áreas de atuação, vistos, nacionalidade e cursos." /></a><a href="https://github.com/OverHorizonPT/advrayner-com-br-demo"><img src="./imagens/projeto-advrayner-com-br.webp" width="416" alt="advrayner.com.br: Guia do visto de procura de trabalho em Portugal, feito para brasileiros." /></a><a href="https://advrayner.pt"><img src="./imagens/projeto-advrayner-pt.webp" width="416" alt="advrayner.pt: Advocacia de imigração em Portugal e Espanha: vistos, nacionalidade e ações contra a AIMA." /></a><a href="https://github.com/OverHorizonPT/advrayner-site-demo"><img src="./imagens/projeto-advrayner-site.webp" width="416" alt="advrayner.site: Imigração para Portugal com apoio jurídico: vistos e nacionalidade." /></a>
 
 </div>
 
