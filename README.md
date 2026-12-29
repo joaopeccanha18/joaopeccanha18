@@ -1,134 +1,127 @@
-<!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=João%20Peçanha&fontSize=70&fontAlignY=35&animation=twinkling&fontPattern=Oswald" />
-    <br />
-  <img src="./cracha-joao.svg" width="260" alt="Crachá de João Peçanha, FDE Pleno, iOS e Android Developer na Over Horizon" />
-  
-  <h3>
-    <a href="https://readme-typing-svg.herokuapp.com"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Full+Stack+Developer;Cloud+Architecture;Advanced+DevOps" alt="Typing SVG" /></a>
-  </h3>
-  
-  <p>
-    <b>Senior Full Stack Developer · 📍 Aveiro, PT 🇵🇹</b>
-  </p>
 
-  <p>
-    <a href="#"><img src="https://img.shields.io/badge/Status-Disponível_para_projetos-3fb950?style=for-the-badge&logoColor=white" alt="Status" /></a>
-    <a href="#"><img src="https://img.shields.io/badge/Open_to-Collaborate-58a6ff?style=for-the-badge&logoColor=white" alt="Collab" /></a>
-    <a href="#"><img src="https://img.shields.io/badge/Always-Learning-d29922?style=for-the-badge&logoColor=white" alt="Learning" /></a>
-  </p>
+<img src="./cracha-joao.svg" width="220" alt="Crachá de João Peçanha, FDE Pleno, iOS e Android Developer na Over Horizon" />
+
+# João Peçanha
+
+**Forward Deployed Engineer (FDE) Pleno · iOS & Android Developer**
+
+Crio sites, aplicativos, automações e agentes de IA, da conversa com o cliente até o sistema em produção.
+
+📍 Aveiro, Portugal · 🏢 [Over Horizon](https://overhorizon.com.br) · 🎓 Escola Profissional de Aveiro
+
+[**LinkedIn**](https://www.linkedin.com/in/joaopeccanha/) · [**Instagram**](https://www.instagram.com/joaopeccanha/)
+
 </div>
 
-<br/>
+## 🌅 Trabalhos na Over Horizon
 
-<div align="center">
-  <a href="#-tech-stack">Tech Stack</a> • 
-  <a href="#-projetos-em-destaque">Projetos</a> • 
-  <a href="#-github-stats">Stats</a> • 
-  <a href="#-conecta-comigo">Contacto</a>
-</div>
-
-<br/>
-
-## 👤 Sobre Mim 
-
-<p align="center">
-  Bem-vindo ao meu percurso digital! Sou apaixonado por explorar as mais recentes tecnologias de desenvolvimento e desenhar arquiteturas eficientes e limpas. Mais que lógica, para mim código é arte.
-</p>
-
-```typescript
-const dev = {
-  name:         "João Peçanha",
-  education:    "Escola Profissional de Aveiro — Desenvolvimento de Software",
-  currentFocus: ["Cloud Architecture", "System Design", "Advanced DevOps"],
-  interests:    ["Applied AI", "Automation", "Embedded Systems", "Bots"],
-  location:     "Aveiro, Portugal 🇵🇹",
-  dailyLog:     "Turning complex algorithms into simple and scalable solutions."
-};
-```
-
----
-
-## 🚀 Tech Stack
-
-<p align="center">
-  <i>As linguagens, ferramentas e infraestruturas que impulsionam os meus projetos diários.</i>
-</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,php,python,lua" /><br><br>
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,figma,react" /><br><br>
-    <img src="https://skillicons.dev/icons?i=mysql,docker,nginx,linux,bash" /><br><br>
-    <img src="https://skillicons.dev/icons?i=vercel,netlify,github,git" />
-  </a>
-</p>
-
----
-
-## 🌟 Projetos em Destaque
+Sites e aplicativos feitos na [Over Horizon](https://overhorizon.com.br).
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ FivemModForDiscord</h3>
-      <p align="center">
-        Sistema de integração completo entre servidor FiveM de roleplay e Discord. Bot com gestão de membros, logs e comandos personalizados robustos.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=nodejs,discord" alt="Stack" height="40" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🌿 PlantEyeAI</h3>
-      <p align="center">
-        Assistente botânico inteligente com Visão Computacional. Projetado para analisar, diagnosticar e monitorizar a saúde das plantas em tempo real.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=ts,react" alt="Stack" height="40" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎙️ LegalTranscriber</h3>
-      <p align="center">
-        Transcrição de áudio fluida via Whisper-large-v3 com ligação ao WhatsApp Web. Concebido com arquitetura orientada à preservação da privacidade e eficácia.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=js,python" alt="Stack" height="40" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🔒 Em construção...</h3>
-      <p align="center">
-        <i>A arquitetar os próximos passos em soluções distribuídas. Vem espreitar em breve! 👀</i><br><br>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://imigrar.org"><img src="./projetos/imigrar.webp" alt="Portal Imigrar.org no computador e no celular" width="100%" /></a>
+<h3><a href="https://imigrar.org">Imigrar.org</a></h3>
+<p>Portal de notícias, vagas de emprego e guias sobre a vida em Portugal, com um app próprio para o jornal.</p>
+<p><code>WordPress</code> <code>React Native</code> <code>Expo</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://app.lusoplus.imigrar.org"><img src="./projetos/luso.webp" alt="Quiz Luso+ no computador e no celular" width="100%" /></a>
+<h3><a href="https://app.lusoplus.imigrar.org">Luso+</a></h3>
+<p>Quiz diário sobre história, língua e cultura de Portugal, com sequência, 20 níveis e 13 medalhas.</p>
+<p><code>TypeScript</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://autentique.pt"><img src="./projetos/autentique.webp" alt="Site da Autentique no computador e no celular" width="100%" /></a>
+<h3><a href="https://autentique.pt">Autentique</a></h3>
+<p>Site de autenticação de documentos, com preços abertos e pedido de triagem.</p>
+<p><code>TypeScript</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://raizonline.com"><img src="./projetos/raizes.webp" alt="Site da Raízes no computador e no celular" width="100%" /></a>
+<h3><a href="https://raizonline.com">Raízes</a></h3>
+<p>Site de uma mentoria e comunidade para mulheres.</p>
+<p><code>Astro</code></p>
+</td>
+</tr>
 </table>
 
----
+## 🏋️ Trabalhos no Balance Fitness Club
 
-## 📈 GitHub Stats
+Sistemas para as telas do ginásio, em Aveiro.
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./projetos/painel-digital.webp" alt="Ilustração de uma TV com o mapa de aulas" width="100%" />
+<h3>Painel Digital</h3>
+<p>TV do ginásio que alterna entre os mapas de aulas e as fotos do clube, com relógio e meteorologia. A equipe atualiza tudo pelo Google Drive.</p>
+<p><code>JavaScript</code> <code>Google Apps Script</code><br/><sub>Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="./projetos/painel-fotos.webp" alt="Ilustração de fotos enviadas do celular para um mural" width="100%" />
+<h3>Mural de Fotos</h3>
+<p>Os membros enviam a foto pelo celular e ela aparece no telão poucos segundos depois. As antigas saem sozinhas em 30 dias.</p>
+<p><code>JavaScript</code> <code>Google Apps Script</code><br/><sub>Código privado</sub></p>
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=joaopeccanha&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" width="50%" />
-</div>
+## 🎓 Projetos acadêmicos
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://aquagestbc.pt"><img src="./projetos/aquagest.webp" alt="AquaGest no computador e no celular" width="100%" /></a>
+<h3><a href="https://aquagestbc.pt">AquaGest</a></h3>
+<p>Projeto final de curso (PAP), já em produção. Gestão de escolas de natação, com chamada em tempo real na borda da piscina, turmas e alunos.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code><br/><sub>Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/joaopeccanha18/PlantEyeAI"><img src="./projetos/planteye.webp" alt="Ilustração de uma folha analisada pela câmera" width="100%" /></a>
+<h3><a href="https://github.com/joaopeccanha18/PlantEyeAI">PlantEyeAI</a></h3>
+<p>Diagnóstico florestal por imagem: pragas do eucalipto, espécies invasoras e mapa das análises. Feito com Ricardo Cândido.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code><br/><sub>Código aberto</sub></p>
+</td>
+</tr>
+</table>
 
-## 🤝 Conecta comigo
+## 🛠️ Projetos próprios
 
-<div align="center">
-  <a href="https://github.com/joaopeccanha">
-    <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./projetos/parksmart.webp" alt="Painel de gestão do ParkSmart" width="100%" />
+<h3>ParkSmart</h3>
+<p>Estacionamento monitorado vaga a vaga, com painel para os condutores e um simulador que faz o papel dos sensores.</p>
+<p><code>Node.js</code> <code>React</code> <code>WebSocket</code> <code>SQLite</code><br/><sub>Código privado</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/joaopeccanha18/FivemModForDiscord"><img src="./projetos/fivem.webp" alt="Ilustração de uma cidade ligada a um canal do Discord" width="100%" /></a>
+<h3><a href="https://github.com/joaopeccanha18/FivemModForDiscord">FiveM + Discord</a></h3>
+<p>Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs, tudo configurado por comandos.</p>
+<p><code>Node.js</code> <code>discord.js</code> <code>MySQL</code> <code>Lua</code><br/><sub>Código aberto</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./projetos/vozap.webp" alt="Ilustração de um áudio virando texto" width="100%" />
+<h3>VoZap</h3>
+<p>Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA.</p>
+<p><code>JavaScript</code> <code>Whisper</code> <code>Groq</code><br/><sub>Código privado</sub></p>
+</td>
+</tr>
+</table>
 
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</div>
+## Tecnologias
+
+| Área | O que uso |
+|---|---|
+| **Mobile** | React Native e Expo nos projetos; também Swift e Kotlin |
+| **Interfaces** | TypeScript, JavaScript, React, Astro, Tailwind CSS, HTML, CSS, Figma |
+| **Back-end e dados** | Node.js, Python, PHP, PostgreSQL, Supabase, MySQL, SQLite |
+| **IA e automação** | Gemini, Whisper, Google Apps Script, bots para Discord |
+| **Infraestrutura** | Docker, Nginx, Linux, Vercel, Netlify, Git |
