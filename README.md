@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<a href="https://github.com/joaopeccanha18/painel-digital-demo"><img src="./imagens/projeto-painel-digital.webp" width="416" alt="Painel Digital: TV do ginásio com mapas de aulas, fotos, relógio e meteorologia, atualizada pelo celular. Feito com JavaScript, Google Apps Script." /></a><a href="https://github.com/joaopeccanha18/mural-fotos-demo"><img src="./imagens/projeto-mural-fotos.webp" width="416" alt="Mural de Fotos: O membro envia a foto pelo celular e ela aparece no telão poucos segundos depois. Feito com JavaScript, Google Apps Script." /></a>
+<a href="https://github.com/joaopeccanha18/painel-digital-demo"><img src="./imagens/projeto-painel-digital.webp" width="416" alt="Painel Digital: TV do ginásio com mapas de aulas, fotos, relógio e meteorologia, atualizada pelo celular. Feito com JavaScript, Google Apps Script." /></a><a href="https://github.com/joaopeccanha18/mural-fotos-demo"><img src="./imagens/projeto-mural-fotos.svg" width="416" alt="Mural de Fotos: O membro envia a foto pelo celular e ela aparece no telão poucos segundos depois. Feito com JavaScript, Google Apps Script." /></a>
 
 </div>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<a href="https://github.com/joaopeccanha18/parksmart-demo"><img src="./imagens/projeto-parksmart.webp" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /></a><a href="https://github.com/joaopeccanha18/fivem-demo"><img src="./imagens/projeto-fivem.webp" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /></a><a href="https://github.com/joaopeccanha18/vozap-demo"><img src="./imagens/projeto-vozap.webp" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." /></a>
+<a href="https://github.com/joaopeccanha18/parksmart-demo"><img src="./imagens/projeto-parksmart.svg" width="416" alt="ParkSmart: Estacionamento monitorado vaga a vaga, com painel exterior para os condutores. Feito com Node.js, React, WebSocket, SQLite." /></a><a href="https://github.com/joaopeccanha18/fivem-demo"><img src="./imagens/projeto-fivem.svg" width="416" alt="FiveM + Discord: Liga um servidor FiveM ao Discord, com whitelist automática, moderação e logs. Feito com Node.js, discord.js, MySQL, Lua." /></a><a href="https://github.com/joaopeccanha18/vozap-demo"><img src="./imagens/projeto-vozap.svg" width="416" alt="VoZap: Extensão do Chrome que transcreve os áudios do WhatsApp Web com IA. Feito com JavaScript, Whisper, Groq." /></a>
 
 </div>
 
